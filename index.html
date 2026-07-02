@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UKG247 | The Home of UK Garage Radio</title>
+  <meta name="description" content="UKG247 is home of the finest UK Garage, 2-Step, Speed Garage, Bassline and Old Skool anthems. No presenters. No interruptions. Just non-stop UKG." />
+  <meta name="keywords" content="UK Garage Radio, UKG Radio, UK Garage, 2 Step, 2-Step Garage, Speed Garage, Bassline, Old Skool Garage, Garage Music Online, UKG247" />
+  <link rel="canonical" href="https://ukg247.com/" />
+  <meta name="theme-color" content="#ffe500" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="UKG247 | The Home of UK Garage" />
+  <meta property="og:description" content="Non-stop UK Garage, 2-Step, Speed Garage, Bassline and Old Skool anthems, 24/7." />
+  <meta property="og:url" content="https://ukg247.com/" />
+  <meta property="og:image" content="https://ukg247.com/assets/og-image.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="preconnect" href="https://az13.yesstreaming.net" crossorigin />
+  <link rel="stylesheet" href="/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RadioStation",
+    "name": "UKG247",
+    "url": "https://ukg247.com/",
+    "description": "UKG247 is home of the finest UK Garage, 2-Step, Speed Garage, Bassline and Old Skool anthems.",
+    "genre": ["UK Garage", "2-Step", "Speed Garage", "Bassline", "Old Skool Garage"],
+    "sameAs": [],
+    "email": "ukgarage247@gmail.com"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#player">Skip to player</a>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="UKG247 home">
+      <span class="brand-main">UKG<span>247</span></span>
+      <span class="brand-sub">UK Garage • 24/7 • 365</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#listen">Listen</a>
+      <a href="#recent">Recently Played</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="listen">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <div class="live-pill"><span></span><b id="statusText">Live now</b></div>
+        <h1>The Home of <span>UK Garage</span></h1>
+        <p>UKG247 home of the finest UK Garage, 2-Step, Speed Garage, Bassline and Old Skool anthems. No presenters. No interruptions. Just non-stop UKG.</p>
+      </div>
+
+      <section class="player-card" id="player" aria-label="UKG247 live radio player">
+        <div class="art-wrap">
+          <img id="artwork" src="/assets/og-image.svg" alt="Current track artwork" />
+          <div class="rings" aria-hidden="true"></div>
+        </div>
+        <div class="now">
+          <p class="eyebrow">Now Playing</p>
+          <h2 id="trackTitle">Loading live track…</h2>
+          <p id="trackArtist">UKG247</p>
+          <div class="equaliser" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <div class="controls">
+            <button class="play" id="playButton" type="button" aria-label="Play UKG247 live stream">
+              <span id="playIcon">▶</span>
+            </button>
+            <div class="volume-row">
+              <label for="volume">Volume</label>
+              <input id="volume" type="range" min="0" max="1" step="0.01" value="0.85" />
+            </div>
+          </div>
+          <div class="meta-row">
+            <span id="listeners">Listeners: —</span>
+            <span>128kbps MP3</span>
+            <span>Worldwide</span>
+          </div>
+        </div>
+        <audio id="audio" preload="none" crossorigin="anonymous">
+          <source src="https://az13.yesstreaming.net:8050/radio.mp3" type="audio/mpeg" />
+        </audio>
+      </section>
+    </section>
+
+    <section class="features" aria-label="Station highlights">
+      <article><strong>UK Garage</strong><span>Classics & anthems</span></article>
+      <article><strong>24/7</strong><span>Always on</span></article>
+      <article><strong>Live Metadata</strong><span>Artwork & track info</span></article>
+      <article><strong>No Interruptions</strong><span>Non-stop UKG</span></article>
+    </section>
+
+    <section class="section grid" id="recent">
+      <div>
+        <p class="eyebrow">Recently Played</p>
+        <h2>Fresh from the stream</h2>
+        <p class="muted">This updates automatically from AzuraCast while UKG247 is live.</p>
+      </div>
+      <ol class="history" id="historyList">
+        <li>Loading recent tracks…</li>
+      </ol>
+    </section>
+
+    <section class="section about" id="about">
+      <p class="eyebrow">About UKG247</p>
+      <h2>Non-stop garage energy, all day and all night.</h2>
+      <p>UKG247 is built for UK Garage lovers: 2-Step, Speed Garage, Bassline and Old Skool anthems streaming around the clock. Lock in, tune in, and keep it UKG247.</p>
+      <a class="email" href="mailto:ukgarage247@gmail.com">ukgarage247@gmail.com</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>LOCK IN. TUNE IN. <strong>UKG247.</strong></p>
+    <small>© <span id="year"></span> UKG247.com</small>
+  </footer>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>
